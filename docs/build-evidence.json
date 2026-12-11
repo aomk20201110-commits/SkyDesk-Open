@@ -1,0 +1,59 @@
+{
+  "status": "local candidate; no new hardware validation",
+  "builds": {
+    "stm32": {
+      "code": 25260,
+      "compiler": "Arm Compiler 5.06 update 7 (build 960)",
+      "errors": 0,
+      "flash_end_exclusive": "0x0800c3d0",
+      "flash_start": "0x08000000",
+      "journal_start": "0x0800f800",
+      "programmed_bytes": 50128,
+      "ro": 24792,
+      "rw": 304,
+      "warnings": 0,
+      "zi": 15792
+    },
+    "esp8266": {
+      "architecture": "xtensa",
+      "boot": "import dual_bridge_v6",
+      "configuration": "separate private config.py; relay_config.py optional",
+      "modules": [
+        "audio_dual",
+        "dash_views",
+        "dashboard",
+        "fastcrc",
+        "dual_bridge_v6",
+        "relay_client",
+        "voice_dual",
+        "weather",
+        "weather_codes",
+        "weather_validate"
+      ],
+      "mpy_cross": "MicroPython v1.20.0 on 2023-05-02; mpy-cross emitting mpy v6.1"
+    }
+  },
+  "sha256": {
+    "stm32": {
+      "build-info.json": "017146387a7790f17d7e8095b15a695f42df0a30fa899315d522b274ce18f3ff",
+      "SkyDesk.hex": "57892348f0a8901f111da652da00cff6c2eea421a57165246d9e8f5fa122af61"
+    },
+    "esp8266": {
+      "audio.bin": "7fe7245afb4c1f81838d12d676326d48b81762546e3f6c02441758d9f9a22a84",
+      "audio.idx": "17642d60df90fc897de9623de746c58df4aaa03c914cf97e15ffb72e9d0a0473",
+      "audio_dual.mpy": "33475a34b49c690f1c4268d26552556a5404b1d33836ca2228eeb84ec57bc7bb",
+      "build-info.json": "06a7db1783c0ed7ddf2e6d695f698518617054db6d1c7454d9c08e960c654a2c",
+      "dash_views.mpy": "36e3b81567651fd8b9dfd660673dc8ac36086c97a956508f725c7bcb2edad548",
+      "dashboard.html": "7b218ba38682c0bb21fa458731d1674cda7cc890a00bc20922de7df27f3de838",
+      "dashboard.mpy": "fec522ab7cfbfc2638b3be1cf118089c20c5956d6cf1150e0439ddd0607ba6d9",
+      "dual_bridge_v6.mpy": "84eb2ce7d95c9ddf39ef3e4fea7c4c586d54500c859b49303c7795db2b4be3bf",
+      "fastcrc.mpy": "a10d4d931fed8b8defe4a5652297ca4efacc5934f4b51f35cfd746eb2395c001",
+      "main.py": "485656efc79ea97e007804d9cce88ff763b5fe3552d32ca691e985f237788cbd",
+      "relay_client.mpy": "1960a9ff863c192aec49c48de90ea5b14ed98c89a54683eb92df15a3a000875f",
+      "voice_dual.mpy": "ae10ae261e587592a45442d777ccc7067f407effdc35bce504eb402d2610022e",
+      "weather.mpy": "3cebc9cf3a22b65a8c801eaeae16706c4c683b0c606de0a7460a6b8ffc2c12e0",
+      "weather_codes.mpy": "9e62839af309705dc016c087f786dcb686b76f4f18143fd870f284303a4c08a1",
+      "weather_validate.mpy": "319093324ac5d5dfb1b44a1a1b9c81d140b5f947b0ca853f04f7b88a01470a10"
+    }
+  }
+}

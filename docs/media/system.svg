@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 375" role="img" aria-labelledby="t d">
+<title id="t">SkyDesk data flow and hardware architecture</title><desc id="d">ESP8266 hosts network services and streams audio over SPI. STM32 owns local timers and peripherals.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5 0 7" fill="none" stroke="#56717a" stroke-width="1.1"/></marker></defs>
+<rect width="960" height="375" rx="18" fill="#f3f8f7"/>
+<g fill="none" stroke="#56717a" stroke-width="2"><path d="M233 121h62m212 0h108" marker-start="url(#a)" marker-end="url(#a)"/><path d="M233 215h62m512-94h50v-45m-50 45h50v73m-50-41h103v77" marker-end="url(#a)"/><path d="M400 248v34m310-34v34" marker-end="url(#a)"/></g>
+<g font-family="system-ui,sans-serif" fill="#182b33">
+<g><rect x="31" y="70" width="202" height="89" rx="12" fill="#e5eeef"/><text x="49" y="103" font-weight="650" font-size="18">Wi-Fi / local browser</text><text x="49" y="132" font-size="14">Weather · NTP · HTTP</text></g>
+<g><rect x="31" y="181" width="202" height="67" rx="12" fill="#e5eeef"/><text x="49" y="209" font-weight="650" font-size="17">DHT11</text><text x="49" y="232" font-size="14">Indoor temperature / RH</text></g>
+<g><rect x="295" y="49" width="212" height="199" rx="15" fill="#d6eae7" stroke="#9ebdb8"/><text x="313" y="83" font-weight="700" font-size="22">ESP8266</text><text x="313" y="146" font-size="15">Validate weather</text><text x="313" y="171" font-size="15">Serve dashboard</text><text x="313" y="196" font-size="15">Read indexed audio</text><text x="313" y="221" font-size="15">Pace SPI transfers</text></g>
+<g><rect x="615" y="49" width="192" height="199" rx="15" fill="#dce8f0" stroke="#a3b7c7"/><text x="632" y="83" font-weight="700" font-size="21">STM32F103C8</text><text x="632" y="146" font-size="15">Render UI</text><text x="632" y="171" font-size="15">Decode and mix audio</text><text x="632" y="196" font-size="15">Drive timed peripherals</text><text x="632" y="221" font-size="15">Persist user settings</text></g>
+<g fill="#435e69" font-size="13" text-anchor="middle"><text x="561" y="106" font-weight="700">SPI</text><text x="561" y="148">CRC / ACK</text><text x="561" y="168">Telemetry</text></g>
+<g font-size="13" text-anchor="middle"><text x="879" y="66">OLED / keys</text><text x="882" y="211">RTC / sensors</text><text x="885" y="252">PWM / RGB</text></g>
+<g><rect x="294" y="286" width="213" height="47" rx="9" fill="#e5eeef"/><rect x="615" y="286" width="192" height="47" rx="9" fill="#e5eeef"/><text x="401" y="315" text-anchor="middle" font-size="15">ADPCM bank + index</text><text x="711" y="315" text-anchor="middle" font-size="15">Two-page Flash log</text></g>
+</g></svg>

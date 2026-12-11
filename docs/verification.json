@@ -1,0 +1,30 @@
+{
+  "baseline": "Final accepted device, STM32 UI polish build",
+  "stm32_build": {
+    "errors": 0,
+    "warnings": 0,
+    "code_bytes": 25276,
+    "ro_bytes": 29932,
+    "rw_bytes": 304,
+    "zi_bytes": 15792,
+    "hex_end": "0x800d7f4",
+    "program_verify": "passed on original hardware"
+  },
+  "project_file_paths_checked": [
+    "Start/startup_stm32f10x_md.s",
+    "Start/core_cm3.c",
+    "Start/stm32f10x.h",
+    "Start/system_stm32f10x.c",
+    "Library/misc.c",
+    "Library/stm32f10x_gpio.c",
+    "Library/stm32f10x_rcc.c",
+    "Library/stm32f10x_usart.c",
+    "hardware/Delay.c",
+    "hardware/Delay.h",
+    "User/main.c",
+    "User/stm32f10x_conf.h",
+    "User/stm32f10x_it.c"
+  ],
+  "esp8266_python_ast": "pass",
+  "release_status": "local staging; public assets and clean deployment require final review"
+}

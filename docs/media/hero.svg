@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">SkyDesk, embedded smart desktop companion</title><desc id="d">Original concept illustration of the OLED, keypad and eight-pixel light ring; not a photograph.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#121F31"/><stop offset=".62" stop-color="#111B29"/><stop offset="1" stop-color="#13312F"/></linearGradient>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#273A45"/><stop offset="1" stop-color="#172932"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#577181" fill="none" opacity=".16"/></pattern>
+ <g id="key"><rect width="37" height="24" rx="5" fill="#253945" stroke="#476172"/><path d="M9 10h19" stroke="#8BAAB6" stroke-width="2"/></g>
+</defs>
+<rect x="1" y="1" width="1198" height="558" rx="30" fill="url(#night)"/><rect x="1" y="1" width="1198" height="558" rx="30" fill="url(#grid)"/>
+<g font-family="system-ui, sans-serif">
+ <g transform="translate(72 72)"><circle cx="21" cy="21" r="20" fill="#173D36" stroke="#65E3B7"/><path d="M10 23h7l4-11 5 17 3-6h5" stroke="#9CF8D7" fill="none" stroke-width="2" stroke-linejoin="round"/>
+ <text x="57" y="27" font-size="17" fill="#9CF8D7" letter-spacing="3">WEATHER · FOCUS · TIME</text></g>
+ <text x="68" y="235" font-size="96" fill="#F1F8F8" font-weight="750" letter-spacing="-5">SkyDesk</text>
+ <text x="73" y="285" font-size="24" fill="#BDD1D5">Embedded Smart Desktop Companion</text>
+ <path d="M74 339h415" stroke="#56747A" opacity=".57"/><text x="74" y="380" font-size="18" fill="#DAE9E9" letter-spacing="1.4">STM32F103C8</text><text x="230" y="380" font-size="18" fill="#80E6C0">×</text><text x="255" y="380" font-size="18" fill="#DAE9E9" letter-spacing="1.4">ESP8266</text>
+ <text x="74" y="476" font-size="13" fill="#8DA8AE" letter-spacing="2">ORIGINAL PRODUCT ILLUSTRATION</text>
+</g>
+<g transform="translate(620 86)"><ellipse cx="237" cy="363" rx="224" ry="25" fill="#071914" opacity=".6"/>
+ <rect x="8" y="32" width="456" height="331" rx="35" fill="#081519" stroke="#527C76" stroke-width="2"/>
+ <rect x="0" y="23" width="456" height="329" rx="35" fill="url(#body)" stroke="#638683" stroke-width="2"/>
+ <rect x="27" y="53" width="254" height="144" rx="15" fill="#081618" stroke="#4F736F" stroke-width="2"/>
+ <rect x="39" y="66" width="230" height="119" rx="7" fill="#102723"/>
+ <g fill="#98F3D1" font-family="monospace"><text x="52" y="87" font-size="12" letter-spacing="2">FOCUS / SESSION 01</text><text x="51" y="136" font-size="47" font-weight="bold">25:00</text><rect x="53" y="154" width="197" height="3" rx="2" opacity=".3"/><rect x="53" y="154" width="117" height="3" rx="2"/><text x="53" y="173" font-size="10"># START</text></g>
+ <g transform="translate(34 215)"><use href="#key"/><use href="#key" x="48"/><use href="#key" x="96"/><use href="#key" x="144"/><use href="#key" y="30"/><use href="#key" x="48" y="30"/><use href="#key" x="96" y="30"/><use href="#key" x="144" y="30"/><use href="#key" y="60"/><use href="#key" x="48" y="60"/><use href="#key" x="96" y="60"/><use href="#key" x="144" y="60"/><use href="#key" y="90"/><use href="#key" x="48" y="90"/><use href="#key" x="96" y="90"/><use href="#key" x="144" y="90"/></g>
+ <g transform="translate(353 222)"><circle r="66" fill="#112823" stroke="#6EA98B"/><circle r="48" fill="none" stroke="#529A7C" opacity=".5"/><circle r="29" fill="#132E25"/><g stroke="#142822" stroke-width="2" fill="#A4F4D4"><circle cy="-48" r="8"/><circle cx="34" cy="-34" r="8"/><circle cx="48" r="8"/><circle cx="34" cy="34" r="8"/><circle cy="48" r="8" fill="#EAC88D"/><circle cx="-34" cy="34" r="8" fill="#EAC88D"/><circle cx="-48" r="8" fill="#547A73"/><circle cx="-34" cy="-34" r="8" fill="#547A73"/></g></g>
+</g></svg>

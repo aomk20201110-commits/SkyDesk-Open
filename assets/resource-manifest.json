@@ -1,0 +1,20 @@
+{
+  "alert_cues": 2,
+  "atlas_blocks": 40,
+  "atlas_payload_bytes": 12468,
+  "atlas_uncompressed_bytes": 90112,
+  "audio_bytes": 502268,
+  "blocks": 19318,
+  "format": "Little-endian IMA: predictor(int16), index(uint8), 23 low-nibble-first payload bytes; 47 PCM16 samples per 26-byte block",
+  "index_bytes": 1968,
+  "max_track_error_power_ppm": 20381,
+  "original_music_loops": 6,
+  "semantic_speech_slots": 156,
+  "sha256": {
+    "assets/audio/audio.bin": "d1eaf26cbaa76555c0fc48e4e962ddfd70ce84903924f6c33e553030a4c80f1e",
+    "assets/audio/audio.idx": "17642d60df90fc897de9623de746c58df4aaa03c914cf97e15ffb72e9d0a0473",
+    "firmware/STM32/User/atlas_packed.h": "d238ccd3e0ee7042152246346b2f3191e2ff4dd19cc9ee81f85ddf62770bf980",
+    "firmware/STM32/User/ui_assets.h": "512d7abc24836157bab6b36e9b77773b4f0ce5c3c91048657bc8981acce4caf6"
+  },
+  "tracks": 164
+}

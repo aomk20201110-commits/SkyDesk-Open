@@ -1,0 +1,27 @@
+{
+  "atlas_raw_bytes": 90112,
+  "atlas_encoded_bytes": 12658,
+  "audio_bank_bytes": 502268,
+  "music_decoded_lengths_samples": [
+    14617,
+    15745,
+    16920,
+    18048,
+    19223,
+    20398
+  ],
+  "music_wrap_delta_pcm16": [
+    8,
+    2,
+    6,
+    29,
+    28,
+    13
+  ],
+  "idle_sprite_distinct_images_per_8_frames": [
+    5,
+    2,
+    1,
+    5
+  ]
+}

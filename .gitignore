@@ -1,0 +1,35 @@
+# Local credentials and generated deployments
+**/config.py
+**/relay_config.py
+**/.env
+**/.env.*
+**/wifi_backup_*
+**/board_backup*
+**/local-only/
+**/private/
+**/Objects/
+**/Listings/
+**/DebugConfig/
+**/__pycache__/
+*.uvguix.*
+*.uvoptx
+*.log
+*.pyc
+*.mpy
+*.hex
+*.axf
+*.bin
+*.idx
+*.7z
+*.zip
+*.exe
+*.lnk
+~$*
+# Review and replace embedded art/font data before publishing.
+firmware/STM32/User/atlas_packed.h
+firmware/STM32/User/ui_assets.h
+# Local handoff is excluded from public repository.
+CODEX_LOCAL_HANDOFF.md
+
+# Local build outputs; never Git-source inputs
+/build/
